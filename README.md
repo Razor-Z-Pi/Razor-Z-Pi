@@ -3,20 +3,32 @@
 </div>
 
 <div align="center">
-  <img src="https://i.pinimg.com/564x/48/1b/2a/481b2a6fb860882fcb91e29cf2795a26.jpg" width="200" style="border-radius: 50%; border: 3px solid #4ECDC4; box-shadow: 0 0 20px rgba(78, 205, 196, 0.6);" alt="Avatar"/>
-  
+  <img src="https://i.pinimg.com/564x/48/1b/2a/481b2a6fb860882fcb91e29cf2795a26.jpg" width="170" alt="Avatar"/>
+
   <h1>
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/>
-    Hi, i am Razor-Z-Pi!
-    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"/>
+    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" alt="Wave"/>
+    Hi, I am Razor-Z-Pi!
+    <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px" alt="Wave"/>
   </h1>
 
-  <img src="https://komarev.com/ghpvc/?username=Razor-Z-Pi&style=for-the-badge&color=orange" alt="Profile views"/>
+  <a href="https://github.com/Razor-Z-Pi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4ECDC4&center=true&vCenter=true&width=620&lines=Hi%2C+I+am+Razor-Z-Pi!;Applicant+and+adventurous+programmer;PHP+%7C+Python+%7C+C%23+%7C+JavaScript;Always+learning+something+new" alt="Typing SVG"/>
+  </a>
 
+  <br/><br/>
+
+  <a href="https://github.com/Razor-Z-Pi?tab=followers">
+    <img src="https://img.shields.io/github/followers/Razor-Z-Pi?style=for-the-badge&logo=github&labelColor=1A1A2E&color=4ECDC4" alt="Followers"/>
+  </a>
+  <a href="https://github.com/Razor-Z-Pi?tab=repositories">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRazor-Z-Pi&query=%24.public_repos&label=Repos&style=for-the-badge&logo=github&labelColor=1A1A2E&color=FF6B6B" alt="Public repositories"/>
+  </a>
+  <img src="https://img.shields.io/github/stars/Razor-Z-Pi?style=for-the-badge&logo=github&labelColor=1A1A2E&color=FFE66D" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=Razor-Z-Pi&style=for-the-badge&color=orange" alt="Profile views"/>
 </div>
 
 <div align="center">
-  <img src="https://i.pinimg.com/originals/49/1e/cf/491ecfcebd2192e29b758ca798717ec6.gif" width="400" style="border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" alt="Coding GIF"/>
+  <img src="https://i.pinimg.com/originals/49/1e/cf/491ecfcebd2192e29b758ca798717ec6.gif" width="400" alt="Coding GIF"/>
 </div>
 
 <br/>
@@ -28,7 +40,7 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" style="border-radius: 10px;" alt="Programming"/>
+      <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Programming"/>
     </td>
     <td width="50%">
       <h3>About me</h3>
@@ -51,108 +63,93 @@
 
 <div align="center">
   <h3>Frontend</h3>
-  <img src="https://skillicons.dev/icons?i=html,css,less,sass,js,jquery,ts,vue,nuxtjs,react,redux,nextjs,bootstrap,tailwind,vuetify,materialui,d3,threejs" alt="Frontend" style="margin: 0"/>
-  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/swagger.png" title="Swagger" width="48" height="48" alt="Frontend"/>
-  
+  <img src="https://skillicons.dev/icons?i=html,css,less,sass,js,ts" alt="Markup and languages"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,react,redux,nextjs,jquery" alt="Frameworks and libraries"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=bootstrap,tailwind,vuetify,materialui,d3,threejs" alt="UI and visualization"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
+
   <h3>Backend</h3>
-  <img src="https://skillicons.dev/icons?i=php,python,r,js,cs,cpp,nodejs,express,laravel,symfony,django,flask,dotnet,haxe" alt="Backend"/>
-  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/fastapi.png" title="FastAPI" width="48" height="48" alt="Backend"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/yii/default.svg" title="Yii" width="48" height="48" alt="Backend"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/cakephp/default.svg" title="Cakephp" width="48" height="48" alt="Backend"/>
-  
+  <img src="https://skillicons.dev/icons?i=php,python,r,cs,cpp,haxe" alt="Backend languages"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,symfony,django,flask,fastapi,dotnet" alt="Backend frameworks"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Yii-40B3D8?style=for-the-badge&logo=yii&logoColor=white" alt="Yii"/>
+  <img src="https://img.shields.io/badge/CakePHP-D33C43?style=for-the-badge&logo=cakephp&logoColor=white" alt="CakePHP"/>
+
   <h3>Databases</h3>
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,firebase,mongodb,redis" alt="Databases"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/6910f0503efdd315c8f9b858234310c06e04d9c0/icons/mariadb/mariadb-original-wordmark.svg" title="MariaDB" width="48" height="48" style="margin: 0 5px;" alt="Databases"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/6910f0503efdd315c8f9b858234310c06e04d9c0/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" title="MS SQL Server" width="48" height="48" style="margin: 0 5px;" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,mongodb,redis,firebase" alt="Databases"/>
+  <br/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB"/>
+  <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge" alt="MS SQL Server"/>
 
   <h3>ML | NLP | AI | Data Science | Data analysis</h3>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="ML | NLP | AI | Data Science | Data analysis"/>
-  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" title="NumPy" width="48" height="48" alt="ML | NLP | AI | Data Science | Data analysis"/>
-  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/pandas.png" title="Pandas" width="48" height="48" alt="ML | NLP | AI | Data Science | Data analysis"/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="ML frameworks"/>
+  <br/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 
-  <h3>CMS && Engine</h3>
-  <img src="https://skillicons.dev/icons?i=wordpress" alt="CMS | Engine"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/joomla/default.svg" title="Joomla" width="48" height="48" alt="CMS | Engine"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/october-cms/default.svg" title="October-cms" width="48" height="48" alt="CMS | Engine"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/modx/default.svg" title="Modx" width="48" height="48" alt="CMS | Engine"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/phpbb/default.svg" title="phpBB" width="48" height="48" alt="CMS | Engine"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/drupal/default.svg" title="Drupal" width="48" height="48" alt="CMS | Engine"/>
-  <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/tilda-publishing/default.svg" title="Tilda" width="48" height="48" alt="CMS | Engine"/>
-  
+  <h3>CMS &amp;&amp; Engine</h3>
+  <img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white" alt="Joomla"/>
+  <img src="https://img.shields.io/badge/October%20CMS-E9563A?style=for-the-badge&logo=octobercms&logoColor=white" alt="October CMS"/>
+  <img src="https://img.shields.io/badge/MODX-00A0D1?style=for-the-badge&logo=modx&logoColor=white" alt="MODX"/>
+  <img src="https://img.shields.io/badge/phpBB-0088CC?style=for-the-badge&logo=phpbb&logoColor=white" alt="phpBB"/>
+  <img src="https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white" alt="Drupal"/>
+  <img src="https://img.shields.io/badge/Tilda-FF2D55?style=for-the-badge&logo=tildapublishing&logoColor=white" alt="Tilda"/>
+
   <h3>Tools</h3>
-  <img src="https://skillicons.dev/icons?i=ubuntu,debian,kali,mint,linux,vim,bash,windows,powershell,docker,arduino,vscode,visualstudio,anaconda,androidstudio,atom,eclipse,sublime,gulp,babel,nginx,npm,yarn,postman,figma" alt="Tools"/>
-  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vite.png" title="Vite" width="48" height="48" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=ubuntu,debian,kali,mint,linux,windows,powershell,bash" alt="OS and shell"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,androidstudio,anaconda,atom,eclipse,sublime,vim" alt="Editors and IDEs"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,gulp,babel,npm,yarn,vite,postman,figma,arduino" alt="DevOps, build and design"/>
 </div>
 
 ---
 
-## Statistics GitHub
+## Featured Projects
 
 <div align="center">
-<div align="center">
-  <img height="180em" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Razor-Z-Pi&theme=tokyonight"/>
-  <img height="180em" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Razor-Z-Pi&theme=tokyonight"/>
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Razor-Z-Pi&theme=tokyonight" width="100%"/>
+  <a href="https://github.com/Razor-Z-Pi/HacakatonTaskMonitoringOfHydrologicalActivity">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Razor-Z-Pi&repo=HacakatonTaskMonitoringOfHydrologicalActivity&theme=tokyonight&hide_border=true&bg_color=1A1A2E&title_color=4ECDC4&icon_color=FF6B6B&text_color=FFFFFF" width="48%" alt="Hydrological Activity Monitoring"/>
+  </a>
+  <a href="https://github.com/Razor-Z-Pi/HacakatonTaskWeb-BasedAttendanceTrackingService">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Razor-Z-Pi&repo=HacakatonTaskWeb-BasedAttendanceTrackingService&theme=tokyonight&hide_border=true&bg_color=1A1A2E&title_color=4ECDC4&icon_color=FF6B6B&text_color=FFFFFF" width="48%" alt="Attendance Tracking Service"/>
+  </a>
+  <br/>
+  <a href="https://github.com/Razor-Z-Pi/website-officall-business-card-DSLCC">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Razor-Z-Pi&repo=website-officall-business-card-DSLCC&theme=tokyonight&hide_border=true&bg_color=1A1A2E&title_color=4ECDC4&icon_color=FF6B6B&text_color=FFFFFF" width="48%" alt="Digital Solutions Business Card"/>
+  </a>
+  <a href="https://github.com/Razor-Z-Pi/service-center-admin">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Razor-Z-Pi&repo=service-center-admin&theme=tokyonight&hide_border=true&bg_color=1A1A2E&title_color=4ECDC4&icon_color=FF6B6B&text_color=FFFFFF" width="48%" alt="Service Center Admin"/>
+  </a>
 </div>
 
-<!-- GitHub Streak с кастомным дизайном -->
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Razor-Z-Pi&theme=tokyonight&hide_border=true&background=1A1A2E&stroke=FF6B6B&ring=4ECDC4&fire=FF6B6B&currStreakLabel=4ECDC4" alt="GitHub Streak"/>
-</div>
+---
 
-<!-- График активности -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Razor-Z-Pi&theme=tokyo-night&bg_color=1A1A2E&color=4ECDC4&line=FF6B6B&point=FFFFFF&hide_border=true" width="100%" alt="Activity Graph"/>
-</div>
-
-<!-- Разделитель с анимацией -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## &#127942; Profile Trophies
+## GitHub Statistics
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://img.icons8.com/fluency/48/star.png" width="40"/>
-        <br>
-        <b>Stars</b>
-        <br>
-        <code>42</code>
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/fluency/48/code.png" width="40"/>
-        <br>
-        <b>Commits</b>
-        <br>
-        <code>512</code>
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/fluency/48/repository.png" width="40"/>
-        <br>
-        <b>Repos</b>
-        <br>
-        <code>15</code>
-      </td>
-      <td align="center">
-        <img src="https://img.icons8.com/fluency/48/conference-call.png" width="40"/>
-        <br>
-        <b>Followers</b>
-        <br>
-        <code>128</code>
-      </td>
-    </tr>
-  </table>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Razor-Z-Pi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1A1A2E&title_color=4ECDC4&icon_color=FF6B6B&text_color=FFFFFF&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=Razor-Z-Pi&theme=tokyonight&hide_border=true&background=1A1A2E&stroke=FF6B6B&ring=4ECDC4&fire=FF6B6B&currStreakLabel=4ECDC4" alt="GitHub Streak"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Razor-Z-Pi&layout=donut&theme=tokyonight&hide_border=true&bg_color=1A1A2E&title_color=4ECDC4&text_color=FFFFFF&langs_count=8" alt="Top Languages"/>
 </div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider"/>
 
 ---
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4ECDC4,100:FF6B6B&height=150&section=footer" width="100%" alt="Footer"/>
-  
-  <p>From<strong>Razor-Z-Pi</strong> with &#128150;</p>
+
+  <p>From <strong>Razor-Z-Pi</strong> with &#128150;</p>
   <p>«Do what you love and love what you do»</p>
-  
+
   <!-- Змейка коммитов -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Razor-Z-Pi/Razor-Z-Pi/output/github-contribution-grid-snake-dark.svg">
